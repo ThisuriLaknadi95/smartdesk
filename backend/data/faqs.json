@@ -1,0 +1,50 @@
+[
+  {
+    "id": "faq_001",
+    "category": "billing",
+    "question": "How do I update my payment method?",
+    "answer": "You can update your payment method by going to Account Settings > Billing > Payment Methods. Click 'Edit' next to your current payment method and enter your new card details. Changes take effect immediately."
+  },
+  {
+    "id": "faq_002",
+    "category": "billing",
+    "question": "When will I be charged?",
+    "answer": "You are charged on the same date each month as your original subscription start date. You will receive an email receipt within 24 hours of each charge."
+  },
+  {
+    "id": "faq_003",
+    "category": "account",
+    "question": "How do I reset my password?",
+    "answer": "Click 'Forgot Password' on the login page and enter your email address. You will receive a reset link within 5 minutes. The link expires after 1 hour."
+  },
+  {
+    "id": "faq_004",
+    "category": "account",
+    "question": "How do I cancel my subscription?",
+    "answer": "You can cancel your subscription at any time from Account Settings > Subscription > Cancel Plan. Your access continues until the end of your current billing period. We do not offer refunds for partial months."
+  },
+  {
+    "id": "faq_005",
+    "category": "technical",
+    "question": "Why is the app running slowly?",
+    "answer": "Slow performance is usually caused by browser cache. Try clearing your cache and cookies, then reload. If the issue persists, try a different browser or disable browser extensions."
+  },
+  {
+    "id": "faq_006",
+    "category": "technical",
+    "question": "Which browsers are supported?",
+    "answer": "We support Chrome (v90+), Firefox (v88+), Safari (v14+), and Edge (v90+). Internet Explorer is not supported."
+  },
+  {
+    "id": "faq_007",
+    "category": "technical",
+    "question": "Is my data backed up?",
+    "answer": "Yes. All data is automatically backed up every 24 hours and retained for 30 days. Enterprise plans include real-time backups and 90-day retention."
+  },
+  {
+    "id": "faq_008",
+    "category": "billing",
+    "question": "Do you offer refunds?",
+    "answer": "We offer a full refund within 14 days of your initial purchase if you are not satisfied. After 14 days, refunds are evaluated case by case. Contact support to request a refund."
+  }
+]
